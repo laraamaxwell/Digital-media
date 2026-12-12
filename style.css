@@ -1,0 +1,60 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: white;
+    color: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+}
+/* navigation bar */
+nav {
+    background-color: #1e5d6a;
+    text-align: center;
+    position: sticky;
+    padding: 20px;
+    top: 0;
+    z-index: 100;
+}
+nav a {
+    color: white;
+    margin: 15px;
+    font-size: 18px;
+}
+section {
+scroll-margin-top: 100px;
+}
+
+/* headings */
+h1 {
+    font-size: 50px;
+}
+h2 {
+    font-size: 35px;
+    color: #000000;
+    margin-bottom: 25px;
+}
+h3 {
+    font-size: 35px;
+    color: #000000;
+    margin-bottom: 25px;
+}
+
+
+#designs {
+    background-color: #1e5d6a;
+    color:white;
+}
+#designs h2, #designs h3 {
+    color: white;
+}
+#reflection {
+    background-color: white;
+    color: #000000;
+}
+img {
+    max-width: 100%
+}
+
